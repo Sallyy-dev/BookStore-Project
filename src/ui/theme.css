@@ -1,0 +1,69 @@
+/* ============================================
+   BookSearch — Shared Design Tokens
+   One palette + type system used across every
+   page so the site reads as one product.
+   ============================================ */
+
+:root {
+  /* Brand */
+  --color-primary: #6C3CE9;
+  --color-primary-dark: #4B23B8;
+  --color-primary-light: #EFE8FD;
+  --color-primary-soft: rgba(108, 60, 233, 0.08);
+
+  /* Neutrals */
+  --color-dark: #1D1B2E;
+  --color-dark-soft: #2B2843;
+  --color-text: #2A2740;
+  --color-gray: #6B6880;
+  --color-gray-light: #ECE9F5;
+  --color-border: #E3DFF3;
+  --color-bg: #FAF8FF;
+  --color-bg-alt: #F3EFFC;
+  --color-white: #FFFFFF;
+
+  /* Feedback / accent */
+  --color-star: #F5A524;
+
+  /* Typography */
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Shape & shadow */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 20px 45px rgba(29, 27, 46, 0.08);
+  --shadow-card: 0 10px 30px rgba(29, 27, 46, 0.10);
+  --gradient-primary: linear-gradient(135deg, #6C3CE9 0%, #4B23B8 100%);
+}
+
+/* Reusable section heading treatment, shared by every
+   "internal" page (About / Services / Portfolio / Category / Featurebooks) */
+.section-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+  padding: 6px 16px;
+  border-radius: 100px;
+  margin-bottom: 18px;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: 12px;
+}
+
+.section-sub {
+  font-family: var(--font-body);
+  color: var(--color-gray);
+  font-size: 17px;
+  max-width: 620px;
+}

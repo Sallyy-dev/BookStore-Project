@@ -1,0 +1,112 @@
+.cardDetails{
+   /* background-color: var(--color-dark);  */
+   width: 100%;
+   /* height: 100vh; */
+   /* padding-top: 150px; */
+   background: linear-gradient(to bottom, var(--color-primary-light), var(--color-bg));
+}
+
+.cardDetails .container{
+    /* margin-top: 50px; */
+   /* background-color: #ccc; */
+   padding: 20px 0px;
+}
+.cardDetails .container .carddet-button{
+text-align: start;
+border: 1px solid var(--color-border);
+border-radius: 5px;
+width: fit-content;
+font-size: 20px;
+padding: 5px 10px;
+   background-color: var(--color-white);
+   border-color: var(--color-border); 
+   /* color: white; */
+   transition: 0.3s;
+}
+.cardDetails .container .carddet-button:hover{
+background-color: var(--color-dark);
+color: var(--color-white);
+}
+.cardDetails .container .carddet-button .back-search {
+text-decoration: none;
+padding-left: 10px;
+color: var(--color-dark);
+transition: 0.3s;
+}
+.cardDetails .container .carddet-button .back-search:hover {
+color: var(--color-white);
+}
+
+.detaills{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-between;
+    gap: 10px;  
+    text-align: start;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+
+.cardDetails .cardImage img{
+    width: 300px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.cardDetails .cardImage img:hover{
+transform: translateY(-12px);
+}
+.cardDetails .card-detail .card-desc p{
+    width: 700px;
+    color: rgb(141, 139, 139);
+    font-size: 12px;
+}
+
+.card-detail{
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    padding: 20px;
+    background-color: var(--color-white);
+    transition: 0.3s;
+    width: 760px;
+}
+.card-detail:hover{
+   background-color: var(--color-dark);
+   color: var(--color-white);
+    
+}
+.card-detail p{
+    color: rgb(141, 139, 139);
+    font-size: 20px;
+    
+}
+
+
+@media (max-width: 768px) {
+    .card-detail{
+   width:100%;
+        
+    }
+    .cardDetails .card-detail .card-desc p{
+        width: 100%;
+    }
+    .cardDetails .cardImage{
+  margin: 0px auto;
+    }
+    .cardDetails .container .carddet-button{
+       margin-left: 20px;
+        }
+    
+
+     }
+@media (width:1024px) {
+    .card-detail{
+        width:65%;
+             
+         }
+         .cardDetails .card-detail .card-desc p{
+            width: 100%;
+        }
+      
+     }

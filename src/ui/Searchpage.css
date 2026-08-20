@@ -1,0 +1,66 @@
+.searchPage {
+    background-image: url("../images/slider1-1.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    padding: 100px;
+}
+
+.searchPage .part-one .title {
+    color: var(--color-dark);
+}
+
+.search .search-button button {
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary);
+    height: 40px;
+    color: var(--color-white);
+    border: 1px solid var(--color-primary);
+    transition: 0.3s;
+    padding: 5px 12px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.search .search-button button:hover {
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    color: var(--color-white);
+}
+
+.search .input-search .search-icon .icon {
+    position: absolute;
+    left: 5px;
+    bottom: -13px;
+    color: var(--color-gray);
+}
+
+.search .input-search .search-icon {
+    position: relative;
+}
+
+.search .input-search .form input {
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    transition: 0.2s;
+}
+
+.search .input-search .form input:focus {
+    border: 2px solid var(--color-primary);
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    .searchPage {
+        padding: 40px 20px;
+    }
+    .search .input-search .search-icon .icon {
+        width: 20px;
+    }
+    .search .search-button button {
+        padding: 2px 10px;
+        text-align: center;
+        font-weight: 300;
+        height: 30px;
+    }
+}

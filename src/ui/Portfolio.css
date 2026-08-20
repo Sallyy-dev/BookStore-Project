@@ -1,0 +1,131 @@
+.portfolio-hero {
+    padding: 110px 0 60px;
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-primary-light) 0%, var(--color-bg) 100%);
+}
+
+.portfolio-title {
+    font-size: 46px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.portfolio-sub {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.portfolio-grid-section {
+    padding: 70px 0 100px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.portfolio-card {
+    display: flex;
+    gap: 22px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: 0.35s;
+}
+
+.portfolio-card:hover {
+    box-shadow: var(--shadow-card);
+    transform: translateY(-6px);
+}
+
+.portfolio-cover {
+    flex-shrink: 0;
+    width: 110px;
+    height: 150px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.portfolio-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portfolio-body h3 {
+    font-family: var(--font-display);
+    font-size: 21px;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+}
+
+.portfolio-body p {
+    color: var(--color-gray);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.portfolio-tags span {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+    background: var(--color-primary-light);
+    padding: 5px 12px;
+    border-radius: 100px;
+}
+
+.portfolio-cta {
+    margin-top: 70px;
+    text-align: center;
+}
+
+.portfolio-cta p {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+.portfolio-cta-btn {
+    display: inline-block;
+    background: var(--gradient-primary);
+    color: var(--color-white);
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 34px;
+    border-radius: 100px;
+    transition: 0.3s;
+}
+
+.portfolio-cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(108, 60, 233, 0.3);
+}
+
+@media (max-width: 768px) {
+    .portfolio-title {
+        font-size: 30px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+    .portfolio-card {
+        flex-direction: column;
+    }
+    .portfolio-cover {
+        width: 100%;
+        height: 200px;
+    }
+}

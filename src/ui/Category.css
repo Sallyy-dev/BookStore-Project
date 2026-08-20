@@ -1,0 +1,74 @@
+.category {
+    background-color: var(--color-bg-alt);
+}
+
+.category .container {
+    margin-top: 70px;
+}
+
+.category .container .cate-title {
+    padding-top: 50px;
+    text-align: center;
+}
+
+.category .container .cate-title h3 {
+    font-family: var(--font-display);
+    font-size: 38px;
+    color: var(--color-dark);
+}
+
+.category .container .cate-title p {
+    font-size: 17px;
+    color: var(--color-gray);
+}
+
+.category .container .cate-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+
+.category .container .cate-cards .cate-card1 {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-white);
+    padding: 50px 20px;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: 0.35s;
+    text-align: center;
+}
+
+.category .container .cate-cards .cate-card1:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-card);
+}
+
+.category .container .cate-cards .cate-card1:hover .cate-detail h3,
+.category .container .cate-cards .cate-card1:hover .cate-detail p,
+.category .container .cate-cards .cate-card1:hover .cate-icon {
+    color: var(--color-white);
+}
+
+.category .container .cate-cards .cate-card1 .cate-icon {
+    padding-bottom: 20px;
+    color: var(--color-primary);
+    transition: 0.35s;
+}
+
+.category .container .cate-cards .cate-card1 .cate-detail h3 {
+    font-family: var(--font-display);
+    color: var(--color-dark);
+    transition: 0.35s;
+}
+
+.category .container .cate-cards .cate-card1 .cate-detail p {
+    color: var(--color-gray);
+    font-size: 14px;
+    transition: 0.35s;
+}

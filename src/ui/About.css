@@ -1,0 +1,114 @@
+.about-hero {
+    padding: 110px 0 70px;
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-primary-light) 0%, var(--color-bg) 100%);
+}
+
+.about-title {
+    font-size: 46px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-sub {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.about-stats {
+    padding: 50px 0 20px;
+}
+
+.about-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.about-stat-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+    transition: 0.3s;
+}
+
+.about-stat-card:hover {
+    transform: translateY(-6px);
+}
+
+.about-stat-icon {
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.about-stat-card h3 {
+    font-size: 28px;
+    color: var(--color-dark);
+    margin-bottom: 4px;
+}
+
+.about-stat-card p {
+    color: var(--color-gray);
+    font-size: 14px;
+    margin: 0;
+}
+
+.about-values {
+    padding: 80px 0 100px;
+    text-align: center;
+}
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.about-value-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 34px 28px;
+    position: relative;
+}
+
+.about-value-index {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 14px;
+}
+
+.about-value-card h3 {
+    font-size: 20px;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.about-value-card p {
+    color: var(--color-gray);
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .about-title {
+        font-size: 30px;
+    }
+    .about-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-values-grid {
+        grid-template-columns: 1fr;
+    }
+}

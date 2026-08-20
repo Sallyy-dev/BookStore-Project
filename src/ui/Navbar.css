@@ -1,0 +1,89 @@
+.bs-navbar {
+    padding: 14px 0;
+    box-shadow: 0 2px 20px rgba(29, 27, 46, 0.06);
+}
+
+.bs-navbar .container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 20px;
+}
+
+.bs-navbar .navbar-collapse {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    gap: 10px 20px;
+}
+
+.bs-navbar .navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 4px;
+}
+
+.bs-brand {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--color-dark) !important;
+    text-decoration: none;
+}
+
+.bs-navbar .nav-link {
+    font-family: var(--font-body);
+    font-weight: 500;
+    color: var(--color-text) !important;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    transition: 0.25s;
+}
+
+.bs-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 2px;
+    height: 2px;
+    background: var(--color-primary);
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+}
+
+.bs-navbar .nav-link:hover,
+.bs-navbar .nav-link.active {
+    color: var(--color-primary) !important;
+}
+
+.bs-navbar .nav-link:hover::after,
+.bs-navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+.bs-search-link {
+    background: var(--gradient-primary);
+    color: var(--color-white) !important;
+    border-radius: 100px;
+    padding: 8px 22px !important;
+    transition: 0.3s;
+}
+
+.bs-search-link::after {
+    display: none;
+}
+
+.bs-search-link:hover {
+    color: var(--color-white) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(108, 60, 233, 0.25);
+}
