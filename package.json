@@ -1,6 +1,5 @@
 {
-  "homepage": "https://solygamal.github.io/React-project",
-  "name": "task2",
+  "name": "BookStore-Project",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
